@@ -6,9 +6,12 @@
 
 <br>
 
+![Pengunjung](https://komarev.com/ghpvc/?username=Danzkzy&color=7cc4b0&style=flat-square&label=Pengunjung+profil)
+
 [![Website](https://img.shields.io/badge/danangalfaris.my.id-203a43?style=for-the-badge&logo=googlechrome&logoColor=white)](https://danangalfaris.my.id)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-2c5364?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6282129379615)
 [![GitHub](https://img.shields.io/badge/Danzkzy-0f2027?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danzkzy)
+[![TikTok](https://img.shields.io/badge/@danzkzynotdev-2c5364?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@danzkzynotdev)
 
 </div>
 
@@ -50,17 +53,32 @@ const danzkzy = {
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 </div>
 
-## Aktivitas GitHub
+## Statistik GitHub
 
 <div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=Danzkzy&show_icons=true&theme=transparent&hide_border=true&title_color=7cc4b0&icon_color=7cc4b0&text_color=e6edf3&bg_color=00000000" alt="Statistik GitHub Danzkzy" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danzkzy&layout=compact&theme=transparent&hide_border=true&title_color=7cc4b0&text_color=e6edf3&bg_color=00000000" alt="Bahasa yang paling sering dipakai Danzkzy" width="49%">
+
 <img alt="Kontribusi dan streak GitHub Danzkzy" src="https://streak-stats.demolab.com/?user=Danzkzy&hide_border=true&theme=transparent&stroke=7cc4b0&ring=7cc4b0&fire=7cc4b0&currStreakLabel=7cc4b0&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Danzkzy&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=6" alt="Trofi GitHub Danzkzy">
+
+</div>
+
+## Ular kontribusi
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Danzkzy/Danzkzy/output/github-contribution-grid-snake-dark.svg" alt="Ular kontribusi GitHub Danzkzy">
 
 </div>
 
